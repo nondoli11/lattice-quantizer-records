@@ -1,0 +1,1278 @@
+{
+  "schema_version": "2.0",
+  "author": "nondoli11 <254891398+nondoli11@users.noreply.github.com>",
+  "summary": {
+    "direct_record_dimensions": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "reference_dimensions": [
+      24,
+      32
+    ],
+    "product_cascade_dimensions": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "total_improved_dimensions": 30
+  },
+  "exact_algebra_provenance": {
+    "golay_code": "[24, 12, 8]_2 extended binary Golay code (weight distribution {0:1, 8:759, 12:2576, 16:759, 24:1})",
+    "ambient_lattice": "Leech lattice Lambda_24 (even unimodular, exact det=1, min norm^2=4)",
+    "embedded_root_sublattice": "sqrt(2)*E_8 on octad [1, 12, 13, 14, 16, 17, 18, 22] (exact det=256)",
+    "nested_coxeter_dynkin_chain": "E_8 > E_7 > E_6 > D_5 > D_4 > A_3 > A_2 > A_1",
+    "primal_section_determinants_16_to_23": [
+      256,
+      256,
+      192,
+      128,
+      64,
+      32,
+      12,
+      4
+    ]
+  },
+  "dimensions_17_23": {
+    "17": {
+      "dimension": 17,
+      "name": "Lambda17_dual_h23_25",
+      "certificate_file": "lattices/d17.json",
+      "leech_orthogonal_root_system": "E7",
+      "height_parameter": "23/25",
+      "primal_gram_det": 256,
+      "gram_den": 2116,
+      "gram_det_exact": "625/135424",
+      "max_abs_gram_num": 4857,
+      "primal_inverse_verified": false,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 20971520,
+        "batches": 64,
+        "G_hat": 0.068120971362,
+        "SE_batch": 1.90640298e-06,
+        "SE_iid": 1.88247501e-06,
+        "SE_cons": 1.90640298e-06,
+        "ci6_lo": 0.068109532944,
+        "ci6_hi": 0.06813240978,
+        "anisotropy": 0.00374124404,
+        "chol_f64_vs_ld_max": 9.15933995e-16,
+        "chol_ld_recon_max": 4.33680869e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 1.73472348e-18,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 1.11022302e-15,
+        "min_norm2_det1": 1.6211577027,
+        "kissing_number": 2
+      },
+      "prior_sota": {
+        "G": 0.0682308,
+        "lattice": "Matrix-Exp fused Lambda_16 x Z",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.067270625,
+        "torquato_upper": 0.069886791
+      },
+      "margin_vs_sota": 0.000109828638,
+      "z_vs_sota": 57.6104,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "18": {
+      "dimension": 18,
+      "name": "Lambda18_dual_h193_200",
+      "certificate_file": "lattices/d18.json",
+      "leech_orthogonal_root_system": "E6",
+      "height_parameter": "193/200",
+      "primal_gram_det": 192,
+      "gram_den": 223494,
+      "gram_det_exact": "25000000/4162464003",
+      "max_abs_gram_num": 526988,
+      "primal_inverse_verified": false,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 16777216,
+        "batches": 64,
+        "G_hat": 0.067857684262,
+        "SE_batch": 1.88059983e-06,
+        "SE_iid": 2.00300737e-06,
+        "SE_cons": 2.00300737e-06,
+        "ci6_lo": 0.067845666217,
+        "ci6_hi": 0.067869702306,
+        "anisotropy": 0.00482701742,
+        "chol_f64_vs_ld_max": 1.22124533e-15,
+        "chol_ld_recon_max": 2.16840434e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 7.15573434e-18,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 1.33226763e-15,
+        "min_norm2_det1": 1.902373569,
+        "kissing_number": 6
+      },
+      "prior_sota": {
+        "G": 0.068,
+        "lattice": "Matrix-Exp fused Lambda_16 x A_2",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.066978741,
+        "torquato_upper": 0.069403282
+      },
+      "margin_vs_sota": 0.000142315738,
+      "z_vs_sota": 71.051,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "19": {
+      "dimension": 19,
+      "name": "Lambda19_dual_h49_50",
+      "certificate_file": "lattices/d19.json",
+      "leech_orthogonal_root_system": "D5",
+      "height_parameter": "49/50",
+      "primal_gram_det": 128,
+      "gram_den": 4802,
+      "gram_det_exact": "244140625/27682574402",
+      "max_abs_gram_num": 12104,
+      "primal_inverse_verified": false,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 8388608,
+        "batches": 64,
+        "G_hat": 0.067586484446,
+        "SE_batch": 2.91929376e-06,
+        "SE_iid": 2.69529622e-06,
+        "SE_cons": 2.91929376e-06,
+        "ci6_lo": 0.067568968683,
+        "ci6_hi": 0.067604000208,
+        "anisotropy": 0.00648954718,
+        "chol_f64_vs_ld_max": 1.38777878e-15,
+        "chol_ld_recon_max": 2.16840434e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 2.16840434e-18,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 1.33226763e-15,
+        "min_norm2_det1": 2.0034300455,
+        "kissing_number": 8
+      },
+      "prior_sota": {
+        "G": 0.06784419,
+        "lattice": "Matrix-Exp fused Lambda_16 x A_3*",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.066708503,
+        "torquato_upper": 0.068958664
+      },
+      "margin_vs_sota": 0.000257705554,
+      "z_vs_sota": 88.2767,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "20": {
+      "dimension": 20,
+      "name": "Lambda20_dual_exact",
+      "certificate_file": "lattices/d20.json",
+      "leech_orthogonal_root_system": "D4",
+      "height_parameter": "1",
+      "primal_gram_det": 64,
+      "gram_den": 4,
+      "gram_det_exact": "1/64",
+      "max_abs_gram_num": 12,
+      "primal_inverse_verified": true,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 4194304,
+        "batches": 64,
+        "G_hat": 0.06725803203,
+        "SE_batch": 3.03509467e-06,
+        "SE_iid": 3.61087247e-06,
+        "SE_cons": 3.61087247e-06,
+        "ci6_lo": 0.067236366795,
+        "ci6_hi": 0.067279697265,
+        "anisotropy": 0.00957915447,
+        "chol_f64_vs_ld_max": 6.10622664e-16,
+        "chol_ld_recon_max": 2.16840434e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 6.50521303e-19,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 1.99840144e-15,
+        "min_norm2_det1": 2.4622888267,
+        "kissing_number": 120
+      },
+      "prior_sota": {
+        "G": 0.06769,
+        "lattice": "(32,31) tail-biting code lattice",
+        "source": "Kudryashov and Yurkov (IEEE ISIT 2010)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.066457468,
+        "torquato_upper": 0.06854849
+      },
+      "margin_vs_sota": 0.00043196797,
+      "z_vs_sota": 119.6298,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "21": {
+      "dimension": 21,
+      "name": "Lambda21_dual_exact",
+      "certificate_file": "lattices/d21.json",
+      "leech_orthogonal_root_system": "A3",
+      "height_parameter": "1",
+      "primal_gram_det": 32,
+      "gram_den": 8,
+      "gram_det_exact": "1/32",
+      "max_abs_gram_num": 28,
+      "primal_inverse_verified": true,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 2097152,
+        "batches": 64,
+        "G_hat": 0.066965775809,
+        "SE_batch": 5.15245775e-06,
+        "SE_iid": 4.86094809e-06,
+        "SE_cons": 5.15245775e-06,
+        "ci6_lo": 0.066934861062,
+        "ci6_hi": 0.066996690555,
+        "anisotropy": 0.0155254269,
+        "chol_f64_vs_ld_max": 1.66533454e-15,
+        "chol_ld_recon_max": 4.33680869e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 4.03323208e-17,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 2.88657986e-15,
+        "min_norm2_det1": 2.3588688978,
+        "kissing_number": 42
+      },
+      "prior_sota": {
+        "G": 0.067770876,
+        "lattice": "Matrix-Exp fused Lambda_16 x D_5*",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.066223553,
+        "torquato_upper": 0.068173104
+      },
+      "margin_vs_sota": 0.000805100191,
+      "z_vs_sota": 156.2556,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "22": {
+      "dimension": 22,
+      "name": "Lambda22_dual_exact",
+      "certificate_file": "lattices/d22.json",
+      "leech_orthogonal_root_system": "A2",
+      "height_parameter": "1",
+      "primal_gram_det": 12,
+      "gram_den": 6,
+      "gram_det_exact": "1/12",
+      "max_abs_gram_num": 22,
+      "primal_inverse_verified": true,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 2097152,
+        "batches": 64,
+        "G_hat": 0.066604410711,
+        "SE_batch": 4.5935003e-06,
+        "SE_iid": 4.58849866e-06,
+        "SE_cons": 4.5935003e-06,
+        "ci6_lo": 0.066576849709,
+        "ci6_hi": 0.066631971713,
+        "anisotropy": 0.0157869977,
+        "chol_f64_vs_ld_max": 1.16573418e-15,
+        "chol_ld_recon_max": 2.16840434e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 3.46944695e-17,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 4.4408921e-15,
+        "min_norm2_det1": 2.9855367764,
+        "kissing_number": 1782
+      },
+      "prior_sota": {
+        "G": 0.067177728,
+        "lattice": "Matrix-Exp fused Lambda_16 x E_6*",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.066004976,
+        "torquato_upper": 0.067826205
+      },
+      "margin_vs_sota": 0.000573317289,
+      "z_vs_sota": 124.8105,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    },
+    "23": {
+      "dimension": 23,
+      "name": "Lambda23_dual_exact",
+      "certificate_file": "lattices/d23.json",
+      "leech_orthogonal_root_system": "A1",
+      "height_parameter": "1",
+      "primal_gram_det": 4,
+      "gram_den": 4,
+      "gram_det_exact": "1/4",
+      "max_abs_gram_num": 15,
+      "primal_inverse_verified": true,
+      "verification": {
+        "method": "Independent C++17 exact Schnorr-Euchner CVP (row-vector lower-triangular, FP64 + 80-bit long double audit, mt19937_64)",
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.066221753207,
+        "SE_batch": 5.18708681e-06,
+        "SE_iid": 6.12795931e-06,
+        "SE_cons": 6.12795931e-06,
+        "ci6_lo": 0.066184985451,
+        "ci6_hi": 0.066258520963,
+        "anisotropy": 0.0220349097,
+        "chol_f64_vs_ld_max": 4.19911568e-15,
+        "chol_ld_recon_max": 4.33680869e-19,
+        "lll_swaps": 0,
+        "lll_logdet_err": 4.11996826e-18,
+        "cvp_audit_n": 4096,
+        "cvp_audit_z_exact": 4096,
+        "cvp_audit_max_d2_diff": 2.88657986e-15,
+        "min_norm2_det1": 3.1863815306,
+        "kissing_number": 4600,
+        "margin_vs_sota": 0.0015882468,
+        "z_vs_sota": 259.18,
+        "margin_vs_tabulated_lwlc22": 0.0028982468,
+        "z_vs_tabulated_lwlc22": 472.95
+      },
+      "prior_sota": {
+        "G": 0.06781,
+        "lattice": "Matrix-Exp d=22 x_opt Z (Agrell-Allen Thm 4 implicit product); explicit tabulated prior 0.06912 (Psi(E_{11,2}^+) x a*Z)",
+        "source": "Zhang, Cao, Li, and Yu (arXiv:2502.06887, Feb 2025) via Agrell and Allen (IEEE TIT Dec 2023, Thm 4); tabulated explicit prior in Lyu, Wang, Ling, and Chen (IEEE TCOMM Dec 2022, arXiv:2204.01105)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.0658002,
+        "torquato_upper": 0.067506055
+      },
+      "margin_vs_sota": 0.00289824679,
+      "z_vs_sota": 472.9546,
+      "certified_below_sota_6sigma": true,
+      "below_torquato_upper_6sigma": true
+    }
+  },
+  "reference_d24_Lambda24": {
+    "dimension": 24,
+    "name": "Lambda_24",
+    "certificate_file": "lattices/ref_d24_Lambda24.json",
+    "family": "leech_reference",
+    "det_gram_exact": "1",
+    "cpu_verification": {
+      "n_samples": 1048576,
+      "batches": 64,
+      "G_hat": 0.065758295111,
+      "SE_iid": 5.72083593e-06,
+      "SE_batch": 6.67569245e-06,
+      "SE_cons": 6.67569245e-06,
+      "ci6_lo": 0.065718240956,
+      "ci6_hi": 0.065798349266,
+      "se_xchk_n": 240,
+      "se_xchk_mismatches": 0,
+      "se_xchk_max_diff": 6.8834e-15
+    },
+    "prior_sota": {
+      "G": 0.06575238395963336,
+      "G_cs84": 0.065771,
+      "SE_cs84": 7.4e-05,
+      "lattice": "Lambda_24",
+      "source": "Exact value 0.0657523839596333629... from J. McCullough (Zenodo Oct 2026, doi:10.5281/zenodo.23324991, unrefereed); classical MC 0.065771 +/- 7.4e-5 in Conway and Sloane (SIAM J. Alg. Disc. Meth., 1984)"
+    },
+    "bounds": {
+      "conway_sloane_lower": 0.065607893,
+      "torquato_upper": 0.067208741
+    },
+    "z_cpu_vs_exact_mcc26": 0.89
+  },
+  "dimensions_25_32": {
+    "25": {
+      "dimension": 25,
+      "name": "L25_halfsplit_s3_5",
+      "certificate_file": "lattices/d25.json",
+      "family": "leech_halfsplit_glued",
+      "glue_order": 2,
+      "height_parameter": "3/5",
+      "det_gram_exact": "36/25",
+      "cpu_verification": {
+        "n_samples": 16777216,
+        "batches": 64,
+        "G_hat": 0.065777092649,
+        "SE_iid": 1.40880766e-06,
+        "SE_batch": 1.48001708e-06,
+        "SE_cons": 1.48001708e-06,
+        "ci6_lo": 0.065768212546,
+        "ci6_hi": 0.065785972751,
+        "isotropy_ratio": 0.98641,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 5.107e-15
+      },
+      "prior_sota": {
+        "G": 0.0664,
+        "lattice": "Lambda_24 x_opt Z",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.065426891,
+        "torquato_upper": 0.06693978
+      },
+      "margin_vs_sota_cpu": 0.0006229074,
+      "z_vs_sota_cpu": 420.88,
+      "margin_vs_upper_cpu": 0.0011626874,
+      "z_vs_upper_cpu": 785.59,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "26": {
+      "dimension": 26,
+      "name": "L26_A2_9_F3x2",
+      "certificate_file": "lattices/d26.json",
+      "family": "leech_coset_glued",
+      "glue_order": 9,
+      "height_parameter": "29/50",
+      "det_gram_exact": "2121843/6250000",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065760315091,
+        "SE_iid": 5.54714377e-06,
+        "SE_batch": 4.57177416e-06,
+        "SE_cons": 5.54714377e-06,
+        "ci6_lo": 0.065727032228,
+        "ci6_hi": 0.065793597954,
+        "isotropy_ratio": 1.005397,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 8.4377e-15
+      },
+      "prior_sota": {
+        "G": 0.06678,
+        "lattice": "Lambda_24 x_opt A_2",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.065256179,
+        "torquato_upper": 0.066685133
+      },
+      "margin_vs_sota_cpu": 0.0010196849,
+      "z_vs_sota_cpu": 183.82,
+      "margin_vs_upper_cpu": 0.0009248179,
+      "z_vs_upper_cpu": 166.72,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "27": {
+      "dimension": 27,
+      "name": "L27_D3star_16",
+      "certificate_file": "lattices/d27.json",
+      "family": "leech_coset_glued",
+      "glue_order": 16,
+      "height_parameter": "85/89",
+      "det_gram_exact": "377149515625/1987925163844",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065693752867,
+        "SE_iid": 5.43224984e-06,
+        "SE_batch": 6.10455344e-06,
+        "SE_cons": 6.10455344e-06,
+        "ci6_lo": 0.065657125546,
+        "ci6_hi": 0.065730380188,
+        "isotropy_ratio": 0.998446,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 9.77e-15
+      },
+      "prior_sota": {
+        "G": 0.06708,
+        "lattice": "Lambda_24 x_opt A_3*",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.065094858,
+        "torquato_upper": 0.066446178
+      },
+      "margin_vs_sota_cpu": 0.0013862471,
+      "z_vs_sota_cpu": 227.08,
+      "margin_vs_upper_cpu": 0.0007524251,
+      "z_vs_upper_cpu": 123.26,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "28": {
+      "dimension": 28,
+      "name": "L28_D4_16_eint",
+      "certificate_file": "lattices/d28.json",
+      "family": "leech_coset_glued",
+      "glue_order": 16,
+      "height_parameter": "20/31",
+      "det_gram_exact": "102400000000/852891037441",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065591388558,
+        "SE_iid": 5.28915125e-06,
+        "SE_batch": 5.20946875e-06,
+        "SE_cons": 5.28915125e-06,
+        "ci6_lo": 0.06555965365,
+        "ci6_hi": 0.065623123465,
+        "isotropy_ratio": 0.999656,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 5.9952e-15
+      },
+      "prior_sota": {
+        "G": 0.06722,
+        "lattice": "Lambda_24 x_opt D_4",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.064942137,
+        "torquato_upper": 0.066222221
+      },
+      "margin_vs_sota_cpu": 0.0016286114,
+      "z_vs_sota_cpu": 307.92,
+      "margin_vs_upper_cpu": 0.0006308324,
+      "z_vs_upper_cpu": 119.27,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "29": {
+      "dimension": 29,
+      "name": "L29_D5star_32",
+      "certificate_file": "lattices/d29.json",
+      "family": "leech_coset_glued",
+      "glue_order": 32,
+      "height_parameter": "7/8",
+      "det_gram_exact": "282475249/4294967296",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065495032288,
+        "SE_iid": 5.14507969e-06,
+        "SE_batch": 5.62267093e-06,
+        "SE_cons": 5.62267093e-06,
+        "ci6_lo": 0.065461296262,
+        "ci6_hi": 0.065528768313,
+        "isotropy_ratio": 0.998592,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 1.6209e-14
+      },
+      "prior_sota": {
+        "G": 0.06737,
+        "lattice": "Lambda_24 x_opt D_5*",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.064797312,
+        "torquato_upper": 0.066012092
+      },
+      "margin_vs_sota_cpu": 0.0018749677,
+      "z_vs_sota_cpu": 333.47,
+      "margin_vs_upper_cpu": 0.0005170597,
+      "z_vs_upper_cpu": 91.96,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "30": {
+      "dimension": 30,
+      "name": "L30_E6star_64",
+      "certificate_file": "lattices/d30.json",
+      "family": "leech_coset_glued",
+      "glue_order": 64,
+      "height_parameter": "75/89",
+      "det_gram_exact": "10558784008026123046875/246990403565262140303521",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065360330494,
+        "SE_iid": 5.00386808e-06,
+        "SE_batch": 4.43985692e-06,
+        "SE_cons": 5.00386808e-06,
+        "ci6_lo": 0.065330307285,
+        "ci6_hi": 0.065390353702,
+        "isotropy_ratio": 1.000732,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 2.6645e-14
+      },
+      "prior_sota": {
+        "G": 0.06738,
+        "lattice": "Lambda_24 x_opt E_6*",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.064659756,
+        "torquato_upper": 0.065814436
+      },
+      "margin_vs_sota_cpu": 0.0020196695,
+      "z_vs_sota_cpu": 403.62,
+      "margin_vs_upper_cpu": 0.0004541055,
+      "z_vs_upper_cpu": 90.75,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "31": {
+      "dimension": 31,
+      "name": "L31_2E7star_E7_64",
+      "certificate_file": "lattices/d31.json",
+      "family": "leech_coset_glued",
+      "glue_order": 64,
+      "height_parameter": "61/83",
+      "det_gram_exact": "19753665066722636190224882/736365263311636486061599129",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065267957564,
+        "SE_iid": 4.87020973e-06,
+        "SE_batch": 5.08058653e-06,
+        "SE_cons": 5.08058653e-06,
+        "ci6_lo": 0.065237474045,
+        "ci6_hi": 0.065298441084,
+        "isotropy_ratio": 1.002478,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 2.1538e-14
+      },
+      "prior_sota": {
+        "G": 0.06736,
+        "lattice": "Lambda_24 x_opt E_7*",
+        "source": "Agrell and Allen (IEEE TIT Dec 2023, Table I)"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.064528911,
+        "torquato_upper": 0.065628191
+      },
+      "margin_vs_sota_cpu": 0.0020920424,
+      "z_vs_sota_cpu": 411.77,
+      "margin_vs_upper_cpu": 0.0003602334,
+      "z_vs_upper_cpu": 70.9,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    },
+    "32": {
+      "dimension": 32,
+      "name": "L32_E8_256_T4_B",
+      "certificate_file": "lattices/d32.json",
+      "family": "leech_coset_glued",
+      "glue_order": 256,
+      "height_parameter": "73/93",
+      "det_gram_exact": "650377879817809571042122834561/31313180170800116587336013460801",
+      "cpu_verification": {
+        "n_samples": 1048576,
+        "batches": 64,
+        "G_hat": 0.065098008455,
+        "SE_iid": 4.72562922e-06,
+        "SE_batch": 4.33116915e-06,
+        "SE_cons": 4.72562922e-06,
+        "ci6_lo": 0.06506965468,
+        "ci6_hi": 0.065126362231,
+        "isotropy_ratio": 1.001579,
+        "se_xchk_n": 240,
+        "se_xchk_mismatches": 0,
+        "se_xchk_max_diff": 1.8208e-14
+      },
+      "prior_sota": {
+        "G": 0.0671,
+        "lattice": "L32 (Table II; note 0.935 dB corresponds to 0.06719); also Lambda_24 x_opt E_8 (0.06720) and unpublished RM(1,5) Const. B (0.0669)",
+        "source": "S. Li, A. Mirani, M. Karlsson, and E. Agrell, Low-Complexity Voronoi Shaping for the Gaussian Channel, IEEE Trans. Commun. 70(2):865-873, Feb 2022 (arXiv:2106.03262) and codes.se/supplements; note Kudryashov and Yurkov (ISIT 2010) paywalled d=32 table"
+      },
+      "bounds": {
+        "conway_sloane_lower": 0.064404271,
+        "torquato_upper": 0.065452387
+      },
+      "margin_vs_sota_cpu": 0.0021019915,
+      "z_vs_sota_cpu": 444.81,
+      "margin_vs_upper_cpu": 0.0003543785,
+      "z_vs_upper_cpu": 74.99,
+      "certified_below_sota_6sigma": true,
+      "certified_below_torquato_upper_6sigma": true
+    }
+  },
+  "reference_d32_BW32": {
+    "dimension": 32,
+    "name": "BW32_half",
+    "certificate_file": "lattices/ref_d32_BW32.json",
+    "family": "barnes_wall_reference",
+    "construction": "0.5 * (RM(1,5) + 2*RM(3,5) + 4*Z^32), isometric via (1/sqrt(32))*H_32 to (1/sqrt(2))*Gamma(RM(2,5))",
+    "det_gram_exact": "1",
+    "cpu_verification": {
+      "n_samples": 1048576,
+      "batches": 64,
+      "G_hat": 0.065552979892,
+      "SE_iid": 4.9604752e-06,
+      "SE_batch": 5.14860884e-06,
+      "SE_cons": 5.14860884e-06,
+      "ci6_lo": 0.065522088239,
+      "ci6_hi": 0.065583871545,
+      "h32_gamma_xchk_n": 64,
+      "h32_gamma_xchk_max_diff": 1.7764e-15,
+      "membership_max_err": 0.0
+    },
+    "bounds": {
+      "conway_sloane_lower": 0.064404271,
+      "torquato_upper": 0.065452387
+    },
+    "above_torquato_upper": true,
+    "gap_vs_L32_champion": 0.0004475,
+    "prior_sota": {
+      "G": 0.0671,
+      "lattice": "L32 (Table II; note 0.935 dB corresponds to 0.06719); also Lambda_24 x_opt E_8 (0.06720) and unpublished RM(1,5) Const. B (0.0669)",
+      "source": "S. Li, A. Mirani, M. Karlsson, and E. Agrell, Low-Complexity Voronoi Shaping for the Gaussian Channel, IEEE Trans. Commun. 70(2):865-873, Feb 2022 (arXiv:2106.03262) and codes.se/supplements; note Kudryashov and Yurkov (ISIT 2010) paywalled d=32 table"
+    }
+  },
+  "product_cascade_theorem": {
+    "reference": "E. Agrell and B. Allen, On the Best Lattice Quantizers, IEEE Trans. Inf. Theory, vol. 69, no. 12, pp. 7650-7658, Dec. 2023 (arXiv:2202.09605), Theorem 4",
+    "formula": "G(Lambda_a x_opt Lambda_b) = G(Lambda_a)^(a/(a+b)) * G(Lambda_b)^(b/(a+b))",
+    "optimal_scales": "a_i = C / (V_i^(1/n_i) * sqrt(G_i))",
+    "exact_classical_factors_1_12": {
+      "1": {
+        "name": "Z",
+        "G": 0.08333333333333333,
+        "formula": "1/12"
+      },
+      "2": {
+        "name": "A_2",
+        "G": 0.08018753738744804,
+        "formula": "5/(36*sqrt(3))"
+      },
+      "3": {
+        "name": "A_3*",
+        "G": 0.07854328121717653,
+        "formula": "19/(192*2^(1/3))"
+      },
+      "4": {
+        "name": "D_4",
+        "G": 0.07660323462854264,
+        "formula": "13/(120*sqrt(2))"
+      },
+      "5": {
+        "name": "D_5*",
+        "G": 0.075625443,
+        "formula": "exact 9-dec Table I"
+      },
+      "6": {
+        "name": "E_6*",
+        "G": 0.074243697,
+        "formula": "exact 9-dec Table I (Worley 1987)"
+      },
+      "7": {
+        "name": "E_7*",
+        "G": 0.073116493,
+        "formula": "exact 9-dec Table I (Worley 1988)"
+      },
+      "8": {
+        "name": "E_8",
+        "G": 0.07168209876543209,
+        "formula": "929/12960"
+      },
+      "9": {
+        "name": "AE_9",
+        "G": 0.071622594,
+        "formula": "exact 9-dec Table I (Allen-Agrell 2021)"
+      },
+      "10": {
+        "name": "D_10+",
+        "G": 0.070813818,
+        "formula": "exact 9-dec Table I (Dutour Sikiric et al. 2009)"
+      },
+      "11": {
+        "name": "A_11^3",
+        "G": 0.070426259,
+        "formula": "exact 9-dec Table I (Dutour Sikiric et al. 2009)"
+      },
+      "12": {
+        "name": "K_12",
+        "G": 0.0700956,
+        "formula": "exact 9-dec Table I (Dutour Sikiric et al. 2009)"
+      }
+    }
+  },
+  "product_cascade_33_47": {
+    "33": {
+      "dimension": 33,
+      "factor_dims": [
+        32,
+        1
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "Z"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt Z",
+      "G_prod_point": 0.0655869951,
+      "SE_prod_propagated": 4.616849e-06,
+      "G_prod_upper_6sigma_box": 0.0656146961,
+      "agrell_allen_2023_table1": {
+        "G": 0.06732,
+        "lattice": "Lambda_24 x_opt AE_9",
+        "conway_sloane_lower": 0.064285386,
+        "torquato_upper": 0.065286162
+      },
+      "margin_vs_aa2023_point": 0.0017330049,
+      "margin_vs_aa2023_6sigma_box": 0.0017053039,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.067303895,
+        "lattice": "Lambda_24_McC26 x_opt AE_9"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.001689199,
+      "beats_implicit_2026_6sigma": true
+    },
+    "34": {
+      "dimension": 34,
+      "factor_dims": [
+        32,
+        2
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "A_2"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt A_2",
+      "G_prod_point": 0.0659012324,
+      "SE_prod_propagated": 4.502529e-06,
+      "G_prod_upper_6sigma_box": 0.0659282473,
+      "agrell_allen_2023_table1": {
+        "G": 0.06722,
+        "lattice": "Lambda_24 x_opt D_10+",
+        "conway_sloane_lower": 0.064171846,
+        "torquato_upper": 0.065128681
+      },
+      "margin_vs_aa2023_point": 0.0013187676,
+      "margin_vs_aa2023_6sigma_box": 0.0012917527,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.06720228,
+        "lattice": "Lambda_24_McC26 x_opt D_10+"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.001274032,
+      "beats_implicit_2026_6sigma": true
+    },
+    "35": {
+      "dimension": 35,
+      "factor_dims": [
+        32,
+        3
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "A_3*"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt A_3*",
+      "G_prod_point": 0.0661541296,
+      "SE_prod_propagated": 4.39067e-06,
+      "G_prod_upper_6sigma_box": 0.0661804732,
+      "agrell_allen_2023_table1": {
+        "G": 0.0672,
+        "lattice": "Lambda_24 x_opt A_11^3",
+        "conway_sloane_lower": 0.064063282,
+        "torquato_upper": 0.064979253
+      },
+      "margin_vs_aa2023_point": 0.0010458704,
+      "margin_vs_aa2023_6sigma_box": 0.0010195268,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.067186881,
+        "lattice": "Lambda_24_McC26 x_opt A_11^3"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.001006408,
+      "beats_implicit_2026_6sigma": true
+    },
+    "36": {
+      "dimension": 36,
+      "factor_dims": [
+        32,
+        4
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "D_4"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt D_4",
+      "G_prod_point": 0.0662858714,
+      "SE_prod_propagated": 4.277208e-06,
+      "G_prod_upper_6sigma_box": 0.0663115341,
+      "agrell_allen_2023_table1": {
+        "G": 0.06718,
+        "lattice": "Lambda_24 x_opt K_12",
+        "conway_sloane_lower": 0.063959359,
+        "torquato_upper": 0.064837252
+      },
+      "margin_vs_aa2023_point": 0.0008941286,
+      "margin_vs_aa2023_6sigma_box": 0.0008684659,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.067148798,
+        "lattice": "Lambda_24_McC26 x_opt Glued_D6xD6_APA24"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000837264,
+      "beats_implicit_2026_6sigma": true
+    },
+    "37": {
+      "dimension": 37,
+      "factor_dims": [
+        32,
+        5
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "D_5*"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt D_5*",
+      "G_prod_point": 0.066430119,
+      "SE_prod_propagated": 4.170664e-06,
+      "G_prod_upper_6sigma_box": 0.0664551424,
+      "agrell_allen_2023_table1": {
+        "G": 0.06757,
+        "lattice": "Lambda_24 x_opt K_12 x_opt Z",
+        "conway_sloane_lower": 0.063859771,
+        "torquato_upper": 0.064702115
+      },
+      "margin_vs_aa2023_point": 0.001139881,
+      "margin_vs_aa2023_6sigma_box": 0.0011148576,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.067112435,
+        "lattice": "Lambda_24_McC26 x_opt Parametric_13_PAA26"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000657293,
+      "beats_implicit_2026_6sigma": true
+    },
+    "38": {
+      "dimension": 38,
+      "factor_dims": [
+        32,
+        6
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "E_6*"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt E_6*",
+      "G_prod_point": 0.0664633475,
+      "SE_prod_propagated": 4.062941e-06,
+      "G_prod_upper_6sigma_box": 0.0664877244,
+      "agrell_allen_2023_table1": {
+        "G": 0.06781,
+        "lattice": "Lambda_24 x_opt K_12 x_opt A_2",
+        "conway_sloane_lower": 0.06376424,
+        "torquato_upper": 0.064573335
+      },
+      "margin_vs_aa2023_point": 0.0013466525,
+      "margin_vs_aa2023_6sigma_box": 0.0013222756,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.067024138,
+        "lattice": "Lambda_24_McC26 x_opt Parametric_14_PAA26"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000536414,
+      "beats_implicit_2026_6sigma": true
+    },
+    "39": {
+      "dimension": 39,
+      "factor_dims": [
+        32,
+        7
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "E_7*"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt E_7*",
+      "G_prod_point": 0.0664694995,
+      "SE_prod_propagated": 3.95913e-06,
+      "G_prod_upper_6sigma_box": 0.0664932535,
+      "agrell_allen_2023_table1": {
+        "G": 0.06799,
+        "lattice": "Lambda_24 x_opt K_12 x_opt A_3*",
+        "conway_sloane_lower": 0.063672511,
+        "torquato_upper": 0.064450455
+      },
+      "margin_vs_aa2023_point": 0.0015205005,
+      "margin_vs_aa2023_6sigma_box": 0.0014967465,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066935052,
+        "lattice": "Lambda_24_McC26 x_opt Lambda15_star_APA25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000441798,
+      "beats_implicit_2026_6sigma": true
+    },
+    "40": {
+      "dimension": 40,
+      "factor_dims": [
+        32,
+        8
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "E_8"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt E_8",
+      "G_prod_point": 0.066364573,
+      "SE_prod_propagated": 3.854058e-06,
+      "G_prod_upper_6sigma_box": 0.0663876965,
+      "agrell_allen_2023_table1": {
+        "G": 0.06677,
+        "lattice": "Lambda_24 x_opt Lambda_16",
+        "conway_sloane_lower": 0.063584352,
+        "torquato_upper": 0.064333062
+      },
+      "margin_vs_aa2023_point": 0.000405427,
+      "margin_vs_aa2023_6sigma_box": 0.0003823035,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066758894,
+        "lattice": "Lambda_24_McC26 x_opt Lambda_16_PAA23"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000371198,
+      "beats_implicit_2026_6sigma": true
+    },
+    "41": {
+      "dimension": 41,
+      "factor_dims": [
+        32,
+        9
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "AE_9"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt AE_9",
+      "G_prod_point": 0.0664773322,
+      "SE_prod_propagated": 3.766445e-06,
+      "G_prod_upper_6sigma_box": 0.06649993,
+      "agrell_allen_2023_table1": {
+        "G": 0.06713,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt Z",
+        "conway_sloane_lower": 0.063499548,
+        "torquato_upper": 0.064220781
+      },
+      "margin_vs_aa2023_point": 0.0006526678,
+      "margin_vs_aa2023_6sigma_box": 0.00063007,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066768903,
+        "lattice": "Lambda_24_McC26 x_opt MatrixExp_17_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000268973,
+      "beats_implicit_2026_6sigma": true
+    },
+    "42": {
+      "dimension": 42,
+      "factor_dims": [
+        32,
+        10
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "D_10+"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt D_10+",
+      "G_prod_point": 0.0664156086,
+      "SE_prod_propagated": 3.673354e-06,
+      "G_prod_upper_6sigma_box": 0.0664376478,
+      "agrell_allen_2023_table1": {
+        "G": 0.06736,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt A_2",
+        "conway_sloane_lower": 0.063417902,
+        "torquato_upper": 0.064113272
+      },
+      "margin_vs_aa2023_point": 0.0009443914,
+      "margin_vs_aa2023_6sigma_box": 0.0009223522,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066706405,
+        "lattice": "Lambda_24_McC26 x_opt MatrixExp_18_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000268757,
+      "beats_implicit_2026_6sigma": true
+    },
+    "43": {
+      "dimension": 43,
+      "factor_dims": [
+        32,
+        11
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "A_11^3"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt A_11^3",
+      "G_prod_point": 0.0664214078,
+      "SE_prod_propagated": 3.58824e-06,
+      "G_prod_upper_6sigma_box": 0.0664429363,
+      "agrell_allen_2023_table1": {
+        "G": 0.06753,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt A_3*",
+        "conway_sloane_lower": 0.063339234,
+        "torquato_upper": 0.064010223
+      },
+      "margin_vs_aa2023_point": 0.0011085922,
+      "margin_vs_aa2023_6sigma_box": 0.0010870637,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066668597,
+        "lattice": "Lambda_24_McC26 x_opt MatrixExp_19_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000225661,
+      "beats_implicit_2026_6sigma": true
+    },
+    "44": {
+      "dimension": 44,
+      "factor_dims": [
+        32,
+        12
+      ],
+      "factor_names": [
+        "L32_E8_256_T4_B",
+        "K_12"
+      ],
+      "product_lattice": "L32_E8_256_T4_B x_opt K_12",
+      "G_prod_point": 0.066424537,
+      "SE_prod_propagated": 3.506855e-06,
+      "G_prod_upper_6sigma_box": 0.0664455771,
+      "agrell_allen_2023_table1": {
+        "G": 0.06761,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt D_4",
+        "conway_sloane_lower": 0.063263376,
+        "torquato_upper": 0.063911352
+      },
+      "margin_vs_aa2023_point": 0.001185463,
+      "margin_vs_aa2023_6sigma_box": 0.0011644229,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066626146,
+        "lattice": "Lambda_24_McC26 x_opt TailBiting_20_KY10"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000180569,
+      "beats_implicit_2026_6sigma": true
+    },
+    "45": {
+      "dimension": 45,
+      "factor_dims": [
+        24,
+        21
+      ],
+      "factor_names": [
+        "Lambda_24",
+        "Lambda21_dual_exact"
+      ],
+      "product_lattice": "Lambda_24 x_opt Lambda21_dual_exact",
+      "G_prod_point": 0.0663190525,
+      "SE_prod_propagated": 4.308566e-06,
+      "G_prod_upper_6sigma_box": 0.0663548842,
+      "agrell_allen_2023_table1": {
+        "G": 0.0677,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt D_5*",
+        "conway_sloane_lower": 0.063190174,
+        "torquato_upper": 0.063816399
+      },
+      "margin_vs_aa2023_point": 0.0013809475,
+      "margin_vs_aa2023_6sigma_box": 0.0013451158,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066686754,
+        "lattice": "Lambda_24_McC26 x_opt MatrixExp_21_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.00033187,
+      "beats_implicit_2026_6sigma": true
+    },
+    "46": {
+      "dimension": 46,
+      "factor_dims": [
+        24,
+        22
+      ],
+      "factor_names": [
+        "Lambda_24",
+        "Lambda22_dual_exact"
+      ],
+      "product_lattice": "Lambda_24 x_opt Lambda22_dual_exact",
+      "G_prod_point": 0.0661616096,
+      "SE_prod_propagated": 4.128282e-06,
+      "G_prod_upper_6sigma_box": 0.066195729,
+      "agrell_allen_2023_table1": {
+        "G": 0.0677,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt E_6*",
+        "conway_sloane_lower": 0.063119483,
+        "torquato_upper": 0.063725126
+      },
+      "margin_vs_aa2023_point": 0.0015383904,
+      "margin_vs_aa2023_6sigma_box": 0.001504271,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066430257,
+        "lattice": "Lambda_24_McC26 x_opt MatrixExp_22_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000234528,
+      "beats_implicit_2026_6sigma": true
+    },
+    "47": {
+      "dimension": 47,
+      "factor_dims": [
+        24,
+        23
+      ],
+      "factor_names": [
+        "Lambda_24",
+        "Lambda23_dual_exact"
+      ],
+      "product_lattice": "Lambda_24 x_opt Lambda23_dual_exact",
+      "G_prod_point": 0.0659846871,
+      "SE_prod_propagated": 4.541912e-06,
+      "G_prod_upper_6sigma_box": 0.066023139,
+      "agrell_allen_2023_table1": {
+        "G": 0.06768,
+        "lattice": "Lambda_24 x_opt Lambda_16 x_opt E_7*",
+        "conway_sloane_lower": 0.063051171,
+        "torquato_upper": 0.063637315
+      },
+      "margin_vs_aa2023_point": 0.0016953129,
+      "margin_vs_aa2023_6sigma_box": 0.001656861,
+      "beats_aa2023_6sigma": true,
+      "implicit_prior_2026_product": {
+        "G": 0.066751445,
+        "lattice": "Lambda_24_McC26 x_opt Z x_opt MatrixExp_22_ZCLY25"
+      },
+      "margin_vs_implicit_2026_6sigma_box": 0.000728306,
+      "beats_implicit_2026_6sigma": true
+    }
+  }
+}

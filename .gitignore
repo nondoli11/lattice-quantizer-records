@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.so
+*.dll
+*.exe
+verify_laminated_17_23
+verify_glued_24_32
+verify_bw32
